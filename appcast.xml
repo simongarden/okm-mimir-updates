@@ -2,7 +2,12 @@
 IMPORTANT: This file was signed by Sparkle. Any modifications to this file requires re-signing this file with generate_appcast or sign_update! The signed signature will be embedded at the end of this file.
 --><rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
   <channel>
-    <item><title>OKM Mimir 1.2.3（build 70）</title><pubDate>Thu, 10 Dec 2026 15:35:09 +0000</pubDate><sparkle:version>70</sparkle:version><sparkle:shortVersionString>1.2.3</sparkle:shortVersionString><sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion><description sparkle:format="plain-text">Inspector 拍攝資訊：照片有 GPS 時，座標下方新增「以 Google Maps 開啟」連結。
+    <item><title>OKM Mimir 1.2.4（build 71）（測試版）</title><pubDate>Thu, 10 Dec 2026 16:03:20 +0000</pubDate><sparkle:version>71</sparkle:version><sparkle:shortVersionString>1.2.4</sparkle:shortVersionString><sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion><sparkle:channel>beta</sparkle:channel><description sparkle:format="plain-text">對應原始碼改為兩包：每個版本的原始碼包只含 OKM Mimir 自有程式（約 6 MB），第三方上游原始碼另成一包、多個版本共用。
+功能沒有變化。
+
+程式：AGPL-3.0-or-later；名稱、商標及官方品牌素材保留權利。
+同版本原始碼：https://github.com/simongarden/okm-mimir-updates/releases/download/v1.2.4-build71/OKM-Mimir-1.2.4-build71-source.tar.gz
+第三方上游原始碼（與上面合起來是完整對應原始碼）：https://github.com/simongarden/okm-mimir-updates/releases/download/third-party-sources-0625293606cb/third-party-sources-0625293606cb.tar.gz</description><enclosure url="https://github.com/simongarden/okm-mimir-updates/releases/download/v1.2.4-build71/OKM-Mimir-1.2.4-build71-universal.dmg" length="107910663" type="application/octet-stream" sparkle:edSignature="UT56LNFTp8e6FUGy9EuLt9umVQ/jbkTtf20fsif9Okt13eaHw+6BEOGpSy4PDACl7L3hket4IijewWlN1EhPAQ=="></enclosure></item><item><title>OKM Mimir 1.2.3（build 70）</title><pubDate>Thu, 10 Dec 2026 15:35:09 +0000</pubDate><sparkle:version>70</sparkle:version><sparkle:shortVersionString>1.2.3</sparkle:shortVersionString><sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion><description sparkle:format="plain-text">Inspector 拍攝資訊：照片有 GPS 時，座標下方新增「以 Google Maps 開啟」連結。
 點一下在瀏覽器開啟該座標，右鍵可拷貝連結。
 原本的 Apple 地圖小地圖保留。
 
@@ -407,6 +412,6 @@ Markdown 圖表元件更新為 Mermaid 11；EPS 轉譯使用由官方原始碼�
     <language>zh-TW</language>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: 0Eum+xq0+nFZDR+H7dBcpZjnDTWIna/B7H6Q7vJdZqzFarm80ickTlJpVzVZ5kcqO826r/N2NteGCyaiJ2zSCg==
-length: 66379
+edSignature: ZB+9VE//jIGZopyzfWVd+cBytYb/VowDTpZZLkmeF18FtwYwTIwxcmLq8QPfOZEL/sSSuvI+81zIdBPJEYSTAg==
+length: 67693
 -->
