@@ -2,7 +2,12 @@
 IMPORTANT: This file was signed by Sparkle. Any modifications to this file requires re-signing this file with generate_appcast or sign_update! The signed signature will be embedded at the end of this file.
 --><rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
   <channel>
-    <item><title>OKM Mimir 1.2.2（build 69）</title><pubDate>Tue, 24 Nov 2026 07:24:27 +0000</pubDate><sparkle:version>69</sparkle:version><sparkle:shortVersionString>1.2.2</sparkle:shortVersionString><sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion><description sparkle:format="plain-text">縮圖目錄表：平均列間距、每格資訊開關
+    <item><title>OKM Mimir 1.2.3（build 70）</title><pubDate>Thu, 10 Dec 2026 15:35:09 +0000</pubDate><sparkle:version>70</sparkle:version><sparkle:shortVersionString>1.2.3</sparkle:shortVersionString><sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion><description sparkle:format="plain-text">Inspector 拍攝資訊：照片有 GPS 時，座標下方新增「以 Google Maps 開啟」連結。
+點一下在瀏覽器開啟該座標，右鍵可拷貝連結。
+原本的 Apple 地圖小地圖保留。
+
+程式：AGPL-3.0-or-later；名稱、商標及官方品牌素材保留權利。
+同版本原始碼：https://github.com/simongarden/okm-mimir-updates/releases/download/v1.2.3-build70/OKM-Mimir-1.2.3-build70-source.tar.gz</description><enclosure url="https://github.com/simongarden/okm-mimir-updates/releases/download/v1.2.3-build70/OKM-Mimir-1.2.3-build70-universal.dmg" length="107910186" type="application/octet-stream" sparkle:edSignature="qBPbXfNDySfoEEwpB0ikLTD1xtRzqT2sjTJYhu11Wg3pH0ATC9rrra8vr7b1zoigo3nbXolzHkk3XNd2cQiZCA=="></enclosure></item><item><title>OKM Mimir 1.2.2（build 69）</title><pubDate>Tue, 24 Nov 2026 07:24:27 +0000</pubDate><sparkle:version>69</sparkle:version><sparkle:shortVersionString>1.2.2</sparkle:shortVersionString><sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion><description sparkle:format="plain-text">縮圖目錄表：平均列間距、每格資訊開關
 
 ・列數依扣掉頁首、頁尾後的可用高度計算：標題、專案名稱、日期、Logo、頁碼都不印時，不再保留對應的空間。
 ・排滿的頁面平均分配列間距，選 4 欄以上時頁面下方不再大片留白；只有一頁且排不到最後一列時維持一般間距，多頁時最後一頁沿用前面各頁的列距。
@@ -402,6 +407,6 @@ Markdown 圖表元件更新為 Mermaid 11；EPS 轉譯使用由官方原始碼�
     <language>zh-TW</language>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: Xl6wosW9cc3QGq8NofNrhCzPspVRz1g5uO/ms6g9QRA84toxNHkJ7IxH+xWLPYIfX5DzS0KLJAxF5qnoZ0A9Bw==
-length: 65314
+edSignature: 0Eum+xq0+nFZDR+H7dBcpZjnDTWIna/B7H6Q7vJdZqzFarm80ickTlJpVzVZ5kcqO826r/N2NteGCyaiJ2zSCg==
+length: 66379
 -->
